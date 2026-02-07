@@ -17,7 +17,8 @@
 # 상세
 
 
-![alt](https://registered-white-7f8ljqhefd.edgeone.app/Minecraft%20NeoForge_%201.21.1%20-%20싱글플레이%202026-02-07%2022-44-17.gif)
+![Minecraft NeoForge_ 1 21 1 - 싱글플레이 2026-02-07 22-44-17](https://github.com/user-attachments/assets/def1f5c2-d2c5-46a6-9b8d-5dec5fa7234c)
+
 
 모드 설치후 구조물 상자를 우클릭하면 위와 같은 ui가 나오는데 회전판이 돌아가는거에 맞춰 좌클릭하면 트리거를 맞추어 상자를 해금 할수있다.
 
