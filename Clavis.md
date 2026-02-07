@@ -1,7 +1,7 @@
 <img width="480" height="480" alt="image" src="https://github.com/user-attachments/assets/e484fee8-074c-4182-a661-981dff8d0a60" />
 
 
-## 구조물에 자물쇠가 추가되는 모드. 
+## [모드 다운로드](https://www.curseforge.com/minecraft/mc-mods/clavis)
 
 
 # 개요
