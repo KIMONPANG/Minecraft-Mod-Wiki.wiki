@@ -3,7 +3,7 @@
 
 
 
-* NeoForge 1.21.1 
+* [NeoForge 1.21.1](https://github.com/KIMONPANG/Minecraft-Mod-Wiki/wiki/NeoForge-1.21.1)
 * Forge 1.20.1 
 * Forge 1.19.2 
 * Forge 1.16.5 
