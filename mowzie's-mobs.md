@@ -53,7 +53,9 @@
 ![260px-Entity_MOWM_Foliaath](https://github.com/user-attachments/assets/951c7c5b-7c28-4d41-992d-cd923d8b0076)
 
 체력 10 [하트 5개]
+
 정글 에서 스폰 하는 적대적인 식물.
+
 성질이 더러워서 거의 모든 몹를 공격한다.
 
 
