@@ -1,7 +1,7 @@
 
 <img width="480" height="480" alt="638923324982606682" src="https://github.com/user-attachments/assets/44145d2e-894d-47eb-91e6-68e03bf7f321" />
 
-## [모드](https://www.curseforge.com/minecraft/mc-mods/revoted-wildfire)
+## [모드 다운로드](https://www.curseforge.com/minecraft/mc-mods/revoted-wildfire)
 
 # 개요
 
