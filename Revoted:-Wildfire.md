@@ -12,7 +12,7 @@
 # 상세
 1.21.1버전만 지원하며 [유튜브 트레일러](https://www.youtube.com/watch?v=L12hjsipBpY)로 기습 발표 되었다. 기존 마크에 업데이트로 추가 되어도 이상함이 없를 정도로 바닐라 친화적인{?]  모드다. 디운로드수는 다른 프로젝트에 비해 저조한 편이다.
 
-# 추가되는 몹 
+> # 추가되는 몹 
 
 > ### 와일드 파이어
 > <img width="480" height="500" alt="CurseForge 2026-02-08 오후 2_36_46" src="https://github.com/user-attachments/assets/67b1613c-d5aa-46e8-8266-e77767145ba5" />
