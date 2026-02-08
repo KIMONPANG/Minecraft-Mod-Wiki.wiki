@@ -20,9 +20,20 @@
 
 ## 체력 : 40 [하트 20개]
 
+
+
+
 ![Minecraft NeoForge_ 1 21 1 - 싱글플레이 2026-02-08 14-56-29(1)](https://github.com/user-attachments/assets/2ce65bb1-d5aa-4d17-9623-35e3c47e31d7)
 
-근처에 대상이 있으면 방패로 튕겨내고 대상이 멀리있다면 화염구로 공격한다.
+_근처에 대상이 있으면 방패로 튕겨내고 대상이 멀리있다면 화염구로 공격한다._
+
+
+
+![Minecraft NeoForge_ 1 21 1 - 싱글플레이 2026-02-08 15-16-53](https://github.com/user-attachments/assets/71c2fd99-1d5d-4900-ae9e-83b7bffc3419)
+
+_참고로 방패가 있어서 연속되는 타격으로 방패를 부서야 공격할수 있다._
+
+# 추가되는 아이템
 
 
 
