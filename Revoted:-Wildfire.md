@@ -34,6 +34,12 @@ _근처에 대상이 있으면 방패로 튕겨내고 대상이 멀리있다면 
 _참고로 방패가 있어서 연속되는 타격으로 방패를 부서야 공격할수 있다._
 
 # 추가되는 아이템
+### Wildfire Fragment
+
+와일드 파이어를 잡으면 일정확률로 나오는 아이템.
+
+<img width="256" height="256" alt="icon 1" src="https://github.com/user-attachments/assets/1984c286-ca78-4e32-93c5-fd7593defb92" />
+
 
 
 
