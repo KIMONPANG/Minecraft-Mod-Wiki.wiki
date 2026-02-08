@@ -41,3 +41,12 @@
 * defiection - 근접 피해 무효 확률 추가
 
 
+* ## 기타 카테고리
+* wisdom - 바닐라 경험치 획득량 증가
+* excavation - 채굴 속도 증가
+* stealth - 적대적인 몹의 감지 범위 감소
+* swift_learning - 스킬 경험치 획득량 증가
+* trait_surge - 특성 파워 증가 
+* magnet - 주변아이템 끌어담김 추가
+* metaboilsm - 음식의 포화도 증가
+* green_thumb - 작물 수확시 2배로 드랍될 확률 증가
