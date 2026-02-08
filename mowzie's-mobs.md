@@ -22,12 +22,41 @@
 
 ![Grottol](https://github.com/user-attachments/assets/204a200c-08d6-4f9e-ba15-2b128a72e8b1)
 
-체력 20 [하트 10개]
+### 체력 20 [하트 10개]
 
 동굴에서 낮은 확률로 스폰하며 플레이어를 보면 즉시 도망가기 떄문에 좀처럼 야생에서 보기 힘들다.
+
+그냥은 공격 할수 없으며 철 곡갱이 이상 으로만 때릴수 있다.
+
+잡으면 100% 확률로 다이아몬드를 드랍한다.
 
 
 ![Minecraft NeoForge_ 1 21 1 - 싱글플레이 2026-02-08 18-20-07](https://github.com/user-attachments/assets/52fd788c-4433-4489-a04b-bc0085abb0d2)
 
 
-그냥은 공격 할수 없으며 철 곡갱이 이상 으로만 때릴수 있다.
+## 랜턴
+![Lantern](https://github.com/user-attachments/assets/5b208396-4939-402a-9700-5a6d69abaf69)
+
+체력 4 [하트 2개]
+
+다크 포레스트 즉, 어두운 숲 바이옴에서 생성 되는 비공격적인 몹이다.
+
+
+잡으면 발광 젤리를 드랍한다.
+
+![Minecraft NeoForge_ 1 21 1 - 싱글플레이 2026-02-08 18-29-06](https://github.com/user-attachments/assets/29d5f8e7-af0f-4beb-a862-56c991cee0f8)
+
+분위기를 위한 몹이며 그외 쓸데는 없다.
+
+## 폴리아
+
+![260px-Entity_MOWM_Foliaath](https://github.com/user-attachments/assets/951c7c5b-7c28-4d41-992d-cd923d8b0076)
+
+체력 10 [하트 5개]
+정글 에서 스폰 하는 적대적인 식물.
+성질이 더러워서 거의 모든 몹를 공격한다.
+
+
+
+
+
