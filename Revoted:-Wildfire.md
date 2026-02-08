@@ -1,3 +1,4 @@
+
 <img width="480" height="480" alt="638923324982606682" src="https://github.com/user-attachments/assets/44145d2e-894d-47eb-91e6-68e03bf7f321" />
 
 ## [모드](https://www.curseforge.com/minecraft/mc-mods/revoted-wildfire)
@@ -12,3 +13,7 @@
 1.21.1버전만 지원하며 [유튜브 트레일러](https://www.youtube.com/watch?v=L12hjsipBpY)로 기습 발표 되었다. 기존 마크에 업데이트로 추가 되어도 이상함이 없를 정도로 바닐라 친화적인{?]  모드다. 디운로드수는 다른 프로젝트에 비해 저조한 편이다.
 
 # 추가되는 몹 
+<img width="480" height="500" alt="CurseForge 2026-02-08 오후 2_36_46" src="https://github.com/user-attachments/assets/67b1613c-d5aa-46e8-8266-e77767145ba5" />
+
+
+wildfire
