@@ -1,4 +1,6 @@
-<img width="480" height="480" alt="638636852863715487" src="https://github.com/user-attachments/assets/4355256f-5fa9-425d-a800-95edd87aec4e" />
+
+<img width="480" height="480" alt="638636852863715487" src="https://github.com/user-attachments/assets/bab490ba-1f00-4fd9-af58-a907d585aec8" />
+
 
 
 ## [모드 다운로드](https://www.curseforge.com/minecraft/mc-mods/tyzs-skills)
@@ -9,7 +11,7 @@
 커스텀 설정이 상당히 쉬워서 모드팩에 추가하기 쉽다.
 
 # 상세
-모드에서 추가된 경험치로 찍를수 있는 스킬은 총 25개, 각각 능력, 전투, 기타, 항목이 있다.
+모드에서 추가된 경험치로 찍를수 있는 스킬은 총 25개, 능력 전투 기타 항목이 있다.
 참고로 핫바에 있는 경험치랑 별도로 판단하기 때문에 광질이나 전투 혹은 몹 번식 으로만 경험치를 얻를수 있다.
 [ 적대적인 몹를 잡아야 경험치가 들어옴 ]
 
